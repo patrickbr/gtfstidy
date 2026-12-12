@@ -3,7 +3,7 @@ module github.com/patrickbr/gtfstidy
 go 1.18
 
 require (
-	github.com/patrickbr/gtfsparser v0.0.0-20261212094447-a506383fcb0d
+	github.com/patrickbr/gtfsparser v0.0.0-20261212111327-5a51abe2d35a
 	github.com/patrickbr/gtfswriter v0.0.0-20260821225435-0a581077911d
 	github.com/paulmach/go.geojson v1.5.0
 	github.com/spf13/pflag v1.0.5
